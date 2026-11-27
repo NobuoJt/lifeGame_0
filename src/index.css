@@ -1,33 +1,463 @@
+/* UI テーマ定義。色はここだけで定義し、コンポーネント側は CSS 変数を参照する。
+   data-theme（系統）× data-color-mode（light/dark）で切り替える。
+   既定は現行のオリジナル × ダーク。 */
+
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --control-radius: 8px;
+
+  --bg: #000000;
+  --text: #fffafa;
+  --muted: #b9b9b9;
+  --surface: #1a1a1a;
+  --surface-2: #242424;
+  --border: #4d4d4d;
+  --accent: #646cff;
+  --link: #646cff;
+  --link-hover: #8b90ff;
+  --focus: #646cff;
+
+  --control-bg: #1a1a1a;
+  --control-text: #fffafa;
+  --control-border: #555555;
+  --control-hover-bg: #2c2c2c;
+
+  --menu-text: #ffffff;
+  --menu-bg: #8b0000;
+  --menu-mode-bg: #800080;
+  --menu-mode-text: #ffffff;
+  --menu-reset-bg: #008000;
+  --menu-reset-text: #ffffff;
+  --menu-random-bg: #006400;
+  --menu-random-text: #ffffff;
+  --random-button-bg: #90ee90;
+  --random-button-text: #000000;
+  --menu-stat-bg: #00008b;
+  --menu-stat-text: #ffffff;
+  --menu-table-bg: #b8860b;
+  --menu-table-text: #ffffff;
+  --menu-table-inner-bg: #d89e0b;
+  --menu-table-inner-text: #ffffff;
+  --next-bg: #f08080;
+  --next-text: #000000;
+  --kill-bg: #000000;
+  --kill-text: #00ffff;
+
+  --option-bg: #8b0000;
+  --option-text: #ffffff;
+  --option-card-bg: #a52a2a;
+  --option-card-text: #ffffff;
+  --table-stripe: #2a2a2a;
+
+  --textarea-bg: #191970;
+  --textarea-text: #f0f8ff;
+  --textarea-border: #f0f8ff;
+  --export-bg: #add8e6;
+  --export-text: #000000;
+  --export-reset-bg: #d3d3d3;
+  --export-reset-text: #000000;
+  --csv-bg: #ffa07a;
+  --csv-text: #000000;
+  --statlog-bg: #90ee90;
+  --statlog-text: #000000;
+}
+
+:root[data-theme="original"][data-color-mode="light"] {
+  --bg: #f5f5f5;
+  --text: #1a1a1a;
+  --muted: #555555;
+  --surface: #ffffff;
+  --surface-2: #ececec;
+  --border: #b9b9b9;
+  --accent: #3b40c9;
+  --link: #3b40c9;
+  --link-hover: #272b9e;
+  --focus: #3b40c9;
+
+  --control-bg: #ffffff;
+  --control-text: #1a1a1a;
+  --control-border: #9a9a9a;
+  --control-hover-bg: #f0f0f0;
+
+  --menu-bg: #a52a2a;
+  --menu-table-bg: #9a6b00;
+  --option-bg: #8b0000;
+  --option-card-bg: #a52a2a;
+  --table-stripe: #f0f0f0;
+}
+
+/* Material Design 3 */
+:root[data-theme="material"] {
+  --font-family: "Roboto", system-ui, -apple-system, "Noto Sans JP", "Hiragino Sans", sans-serif;
+  --control-radius: 20px;
+
+  --bg: #fef7ff;
+  --text: #1d1b20;
+  --muted: #49454f;
+  --surface: #ffffff;
+  --surface-2: #f3edf7;
+  --border: #cac4d0;
+  --accent: #6750a4;
+  --link: #6750a4;
+  --link-hover: #4f378b;
+  --focus: #6750a4;
+
+  --control-bg: #f3edf7;
+  --control-text: #1d1b20;
+  --control-border: #79747e;
+  --control-hover-bg: #e8def8;
+
+  --menu-text: #ffffff;
+  --menu-bg: #6750a4;
+  --menu-mode-bg: #4f378b;
+  --menu-mode-text: #ffffff;
+  --menu-reset-bg: #386a20;
+  --menu-reset-text: #ffffff;
+  --menu-random-bg: #386a20;
+  --menu-random-text: #ffffff;
+  --random-button-bg: #c8e6c9;
+  --random-button-text: #1d1b20;
+  --menu-stat-bg: #0061a4;
+  --menu-stat-text: #ffffff;
+  --menu-table-bg: #7d5260;
+  --menu-table-text: #ffffff;
+  --menu-table-inner-bg: #ffd8e4;
+  --menu-table-inner-text: #31111d;
+  --next-bg: #ffd8e4;
+  --next-text: #31111d;
+  --kill-bg: #1d1b20;
+  --kill-text: #d0bcff;
+
+  --option-bg: #f3edf7;
+  --option-text: #1d1b20;
+  --option-card-bg: #ffffff;
+  --option-card-text: #1d1b20;
+  --table-stripe: #f3edf7;
+
+  --textarea-bg: #f3edf7;
+  --textarea-text: #1d1b20;
+  --textarea-border: #79747e;
+  --export-bg: #d0bcff;
+  --export-text: #21005d;
+  --export-reset-bg: #e8def8;
+  --export-reset-text: #1d1b20;
+  --csv-bg: #ffd8e4;
+  --csv-text: #31111d;
+  --statlog-bg: #c8e6c9;
+  --statlog-text: #1d1b20;
+}
+
+:root[data-theme="material"][data-color-mode="dark"] {
+  --bg: #141218;
+  --text: #e6e0e9;
+  --muted: #cac4d0;
+  --surface: #211f26;
+  --surface-2: #2b2930;
+  --border: #49454f;
+  --accent: #d0bcff;
+  --link: #d0bcff;
+  --link-hover: #eaddff;
+  --focus: #d0bcff;
+
+  --control-bg: #2b2930;
+  --control-text: #e6e0e9;
+  --control-border: #938f99;
+  --control-hover-bg: #36343b;
+
+  --menu-bg: #4f378b;
+  --menu-mode-bg: #6750a4;
+  --menu-reset-bg: #386a20;
+  --menu-random-bg: #2e5d2e;
+  --random-button-bg: #b7f397;
+  --random-button-text: #10200c;
+  --menu-stat-bg: #004a77;
+  --menu-table-bg: #6b4a00;
+  --menu-table-inner-bg: #5c4300;
+  --menu-table-inner-text: #ffe08a;
+  --next-bg: #e8def8;
+  --next-text: #1d1b20;
+  --kill-bg: #d0bcff;
+  --kill-text: #21005d;
+
+  --option-bg: #211f26;
+  --option-text: #e6e0e9;
+  --option-card-bg: #2b2930;
+  --option-card-text: #e6e0e9;
+  --table-stripe: #2b2930;
+
+  --textarea-bg: #141218;
+  --textarea-text: #e6e0e9;
+  --textarea-border: #938f99;
+  --export-bg: #d0bcff;
+  --export-text: #21005d;
+  --export-reset-bg: #36343b;
+  --export-reset-text: #e6e0e9;
+  --csv-bg: #ffd8e4;
+  --csv-text: #31111d;
+  --statlog-bg: #b7f397;
+  --statlog-text: #10200c;
+}
+
+/* デジタル庁デザインシステム */
+:root[data-theme="digital"] {
+  --font-family: "Noto Sans JP", "Hiragino Sans", system-ui, sans-serif;
+  --control-radius: 6px;
+
+  --bg: #ffffff;
+  --text: #1a1a1c;
+  --muted: #626367;
+  --surface: #f8f8fb;
+  --surface-2: #f1f1f4;
+  --border: #d8d8db;
+  --accent: #0017c1;
+  --link: #0017c1;
+  --link-hover: #0031d8;
+  --focus: #0017c1;
+
+  --control-bg: #ffffff;
+  --control-text: #1a1a1c;
+  --control-border: #626367;
+  --control-hover-bg: #f1f1f4;
+
+  --menu-text: #ffffff;
+  --menu-bg: #0017c1;
+  --menu-mode-bg: #0017c1;
+  --menu-mode-text: #ffffff;
+  --menu-reset-bg: #197a4b;
+  --menu-reset-text: #ffffff;
+  --menu-random-bg: #197a4b;
+  --menu-random-text: #ffffff;
+  --random-button-bg: #d7f0e0;
+  --random-button-text: #0b3d25;
+  --menu-stat-bg: #0031d8;
+  --menu-stat-text: #ffffff;
+  --menu-table-bg: #a58000;
+  --menu-table-text: #ffffff;
+  --menu-table-inner-bg: #ffe8a3;
+  --menu-table-inner-text: #4a3a00;
+  --next-bg: #e8f1fe;
+  --next-text: #0017c1;
+  --kill-bg: #1a1a1c;
+  --kill-text: #ffffff;
+
+  --option-bg: #f1f1f4;
+  --option-text: #1a1a1c;
+  --option-card-bg: #ffffff;
+  --option-card-text: #1a1a1c;
+  --table-stripe: #f1f1f4;
+
+  --textarea-bg: #f1f1f4;
+  --textarea-text: #1a1a1c;
+  --textarea-border: #626367;
+  --export-bg: #e8f1fe;
+  --export-text: #0017c1;
+  --export-reset-bg: #f1f1f4;
+  --export-reset-text: #1a1a1c;
+  --csv-bg: #fff1e0;
+  --csv-text: #7a3e00;
+  --statlog-bg: #d7f0e0;
+  --statlog-text: #0b3d25;
+}
+
+:root[data-theme="digital"][data-color-mode="dark"] {
+  --bg: #121212;
+  --text: #f0f0f2;
+  --muted: #b0b0b5;
+  --surface: #1e1e1e;
+  --surface-2: #262626;
+  --border: #4a4a4a;
+  --accent: #7aa2ff;
+  --link: #9db8ff;
+  --link-hover: #c0d2ff;
+  --focus: #7aa2ff;
+
+  --control-bg: #262626;
+  --control-text: #f0f0f2;
+  --control-border: #767676;
+  --control-hover-bg: #333333;
+
+  --menu-bg: #0017c1;
+  --menu-reset-bg: #1d6b43;
+  --menu-random-bg: #1d6b43;
+  --random-button-bg: #b7e4c7;
+  --random-button-text: #0b2417;
+  --menu-stat-bg: #0b3d91;
+  --menu-table-bg: #7a5c00;
+  --menu-table-inner-bg: #5c4600;
+  --menu-table-inner-text: #ffe8a3;
+  --next-bg: #cfe0ff;
+  --next-text: #0b1d3a;
+  --kill-bg: #f0f0f2;
+  --kill-text: #121212;
+
+  --option-bg: #1e1e1e;
+  --option-text: #f0f0f2;
+  --option-card-bg: #262626;
+  --option-card-text: #f0f0f2;
+  --table-stripe: #262626;
+
+  --textarea-bg: #121212;
+  --textarea-text: #f0f0f2;
+  --textarea-border: #767676;
+  --export-bg: #cfe0ff;
+  --export-text: #0b1d3a;
+  --export-reset-bg: #262626;
+  --export-reset-text: #f0f0f2;
+  --csv-bg: #ffe0c2;
+  --csv-text: #4a2a00;
+  --statlog-bg: #b7e4c7;
+  --statlog-text: #0b2417;
+}
+
+/* smartHR */
+:root[data-theme="smarthr"] {
+  --font-family: "Noto Sans JP", "Hiragino Sans", system-ui, sans-serif;
+  --control-radius: 8px;
+
+  --bg: #f8f7f6;
+  --text: #23221f;
+  --muted: #706d65;
+  --surface: #ffffff;
+  --surface-2: #f2f1f0;
+  --border: #d6d3d0;
+  --accent: #0077c7;
+  --link: #0077c7;
+  --link-hover: #005f9e;
+  --focus: #0077c7;
+
+  --control-bg: #ffffff;
+  --control-text: #23221f;
+  --control-border: #d6d3d0;
+  --control-hover-bg: #f2f1f0;
+
+  --menu-text: #ffffff;
+  --menu-bg: #0077c7;
+  --menu-mode-bg: #005f9e;
+  --menu-mode-text: #ffffff;
+  --menu-reset-bg: #0f7f85;
+  --menu-reset-text: #ffffff;
+  --menu-random-bg: #0f7f85;
+  --menu-random-text: #ffffff;
+  --random-button-bg: #d4f4f5;
+  --random-button-text: #053b3f;
+  --menu-stat-bg: #005f9e;
+  --menu-stat-text: #ffffff;
+  --menu-table-bg: #9a6b00;
+  --menu-table-text: #ffffff;
+  --menu-table-inner-bg: #ffe0a3;
+  --menu-table-inner-text: #4a3300;
+  --next-bg: #e7f5fc;
+  --next-text: #005f9e;
+  --kill-bg: #23221f;
+  --kill-text: #ffffff;
+
+  --option-bg: #f2f1f0;
+  --option-text: #23221f;
+  --option-card-bg: #ffffff;
+  --option-card-text: #23221f;
+  --table-stripe: #f2f1f0;
+
+  --textarea-bg: #ffffff;
+  --textarea-text: #23221f;
+  --textarea-border: #d6d3d0;
+  --export-bg: #e7f5fc;
+  --export-text: #005f9e;
+  --export-reset-bg: #f2f1f0;
+  --export-reset-text: #23221f;
+  --csv-bg: #fff0e0;
+  --csv-text: #7a4a00;
+  --statlog-bg: #d4f4f5;
+  --statlog-text: #053b3f;
+}
+
+:root[data-theme="smarthr"][data-color-mode="dark"] {
+  --bg: #1a1a1a;
+  --text: #f2f1f0;
+  --muted: #b5b2ad;
+  --surface: #242424;
+  --surface-2: #2d2d2d;
+  --border: #4a4a4a;
+  --accent: #4db8e8;
+  --link: #6cc6f0;
+  --link-hover: #9adcff;
+  --focus: #4db8e8;
+
+  --control-bg: #2d2d2d;
+  --control-text: #f2f1f0;
+  --control-border: #6b6b6b;
+  --control-hover-bg: #3a3a3a;
+
+  --menu-bg: #005f9e;
+  --menu-mode-bg: #0077c7;
+  --menu-reset-bg: #0f6b70;
+  --menu-random-bg: #0f6b70;
+  --random-button-bg: #a8e6e8;
+  --random-button-text: #053b3f;
+  --menu-stat-bg: #005f9e;
+  --menu-table-bg: #7a5500;
+  --menu-table-inner-bg: #5c4100;
+  --menu-table-inner-text: #ffe0a3;
+  --next-bg: #d9eef7;
+  --next-text: #053b3f;
+  --kill-bg: #f2f1f0;
+  --kill-text: #1a1a1a;
+
+  --option-bg: #242424;
+  --option-text: #f2f1f0;
+  --option-card-bg: #2d2d2d;
+  --option-card-text: #f2f1f0;
+  --table-stripe: #2d2d2d;
+
+  --textarea-bg: #1a1a1a;
+  --textarea-text: #f2f1f0;
+  --textarea-border: #6b6b6b;
+  --export-bg: #d9eef7;
+  --export-text: #053b3f;
+  --export-reset-bg: #2d2d2d;
+  --export-reset-text: #f2f1f0;
+  --csv-bg: #ffe4c7;
+  --csv-text: #4a2a00;
+  --statlog-bg: #a8e6e8;
+  --statlog-text: #053b3f;
+}
+
+/* ベース */
+:root {
+  font-family: var(--font-family);
   line-height: 1.5;
   font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
+  color: var(--text);
+  background-color: var(--bg);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+html,
+body {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg);
+  color: var(--text);
 }
 
 body {
-  margin: 0;
   display: flex;
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+}
+
+a {
+  font-weight: 500;
+  color: var(--link);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
 }
 
 h1 {
@@ -35,34 +465,40 @@ h1 {
   line-height: 1.1;
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
+button,
+input,
+select,
+textarea {
   font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+  font-size: 1em;
+  color: var(--control-text);
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
-  }
+button {
+  border-radius: var(--control-radius);
+  border: 1px solid var(--control-border);
+  padding: 0.6em 1.2em;
+  font-weight: 500;
+  background-color: var(--control-bg);
+  cursor: pointer;
+  transition: border-color 0.25s, background-color 0.25s;
+}
+button:hover {
+  border-color: var(--accent);
+}
+button:focus,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+input,
+select,
+textarea {
+  background-color: var(--control-bg);
+  border: 1px solid var(--control-border);
+  border-radius: 4px;
 }

@@ -1,10 +1,10 @@
 {
   "name": "lifegame_0",
   "private": true,
-  "version": "1.0.10",
+  "version": "1.0.11",
   "type": "module",
-  "author": "NobuoJT",
-  "copyright": "2025 NobuoJT",
+  "author": "NobuoJt",
+  "copyright": "2026 NobuoJt",
   "licenses": [
     {
       "type": "MIT",
@@ -28,6 +28,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "licenses": "pnpm licenses list --prod --json > src/generated/licenses.json",
     "license-check": "node ./licenses/__generate-licenses.cjs",
     "test": "node --test test/*.test.cjs"
   },

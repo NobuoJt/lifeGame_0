@@ -1,6 +1,19 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import packageJson from "../package.json"
+import licensesByLicense from "./generated/licenses.json"
 import './App.css'
+import {
+  COLOR_MODES,
+  COLOR_MODE_META,
+  UI_THEMES,
+  UI_THEME_META,
+  applyTheme,
+  loadThemeSettings,
+  normalizeColorMode,
+  normalizeUiTheme,
+  saveThemeSettings,
+  type ThemeSettings,
+} from './theme'
 //@ts-expect-error [missing .d.ts file]
 import Plotly from "plotly.js-dist"
 
@@ -20,6 +33,19 @@ let interval_ids:NodeJS.Timeout[]=[]
 
 /** リセット時のデータ */
 let dataAtReset:string=""
+
+/** pnpm licenses list --prod --json の生成物を使った OSS 一覧。
+ * 手書きの一覧は持たず、`pnpm licenses` で更新する。 */
+type PnpmLicenseEntry={name:string,versions:string[],license?:string}
+const OSS_LICENSES=Object.entries(licensesByLicense as Record<string,PnpmLicenseEntry[]>)
+  .flatMap(([license,entries])=>entries.flatMap((entry)=>
+    entry.versions.map((version)=>({
+      name:entry.name,
+      version,
+      license:entry.license??license,
+    }))
+  ))
+  .sort((a,b)=>a.name.localeCompare(b.name)||a.version.localeCompare(b.version))
 
 /** バージョン情報の表示 */
 if(!document.title.match(packageJson.version)){
@@ -52,6 +78,20 @@ function App() {
 
   const [dead_color,setDeadColor]=useState('midnightblue')  //盤面死亡数の管理
   const [live_color,setLiveColor]=useState('yellow')  //盤面死亡数の管理
+
+  const [themeSettings,setThemeSettings]=useState<ThemeSettings>(()=>loadThemeSettings())  //UIテーマ設定
+
+  /** テーマ適用と保存。システム設定のときは OS の変更にも追従する。 */
+  useEffect(()=>{
+    applyTheme(themeSettings)
+    saveThemeSettings(themeSettings)
+
+    if(themeSettings.colorMode!=="system") return
+    const media=window.matchMedia("(prefers-color-scheme: light)")
+    const onChange=()=>applyTheme(themeSettings)
+    media.addEventListener("change",onChange)
+    return ()=>media.removeEventListener("change",onChange)
+  },[themeSettings])
 
   let mainContent=<></> //メインコンテンツ用のJSX
 
@@ -106,22 +146,68 @@ function App() {
   if(type2ShowPlayArea=="option"){
     mainContent=<div id="option_area">
       <h1>Option</h1>
-      <h2>Info</h2>
-      <p>Name: {packageJson?.name}</p>
-      <p>Version: {packageJson?.version}</p>
-      <p>Author: {packageJson?.author}</p>
-      <p>License: {packageJson?.licenses?.[0]?.type}</p>
-      <p>Link to License Text: <a target='blank' href="https://github.com/NobuoJt/lifeGame_0/blob/main/LICENSE">https://github.com/NobuoJt/lifeGame_0/blob/main/LICENSE</a></p>
-      <p>List of OSS license used: <a href="https://github.com/NobuoJt/lifeGame_0/tree/main/licenses">https://github.com/NobuoJt/lifeGame_0/tree/main/licenses</a></p>
-      <p>Repository: <a href="{packageJson?.repository?.url}">{packageJson?.repository?.url}</a></p>
-      <p>Copyright: {packageJson?.copyright}</p>
-      <div id="colorSet">
+
+      <section className="option-section" id="theme_set">
+        <h2>UI Theme</h2>
+        <label className="option-field">
+          <span>テーマ</span>
+          <select id="ui_theme" value={themeSettings.theme}
+            onChange={(e)=>{setThemeSettings((prev)=>({...prev,theme:normalizeUiTheme(e.target.value)}))}}>
+            {UI_THEMES.map((theme)=><option key={theme} value={theme}>{UI_THEME_META[theme].label}</option>)}
+          </select>
+        </label>
+        <p className="option-hint">{UI_THEME_META[themeSettings.theme].description}</p>
+        <label className="option-field">
+          <span>カラーモード</span>
+          <select id="color_mode" value={themeSettings.colorMode}
+            onChange={(e)=>{setThemeSettings((prev)=>({...prev,colorMode:normalizeColorMode(e.target.value)}))}}>
+            {COLOR_MODES.map((mode)=><option key={mode} value={mode}>{COLOR_MODE_META[mode].label}</option>)}
+          </select>
+        </label>
+        <p className="option-hint">既定は現行のダーク表示です。設定はこのブラウザに保存されます。盤面の生死カラーは下の Color Setting で別に変更できます。</p>
+      </section>
+
+      <section className="option-section" id="help_info">
+        <h2>Help / Info</h2>
+        <p><strong>使い方:</strong> Mode で表示を切り替え、Button のセルをクリックすると生死を反転できます。Next step で 1 世代進み、AutoStep で自動進行します。</p>
+        <p>Name: {packageJson.name}</p>
+        <p>Version: {packageJson.version}</p>
+        <p>Service Worker: なし</p>
+        <p>Author: {packageJson.author}</p>
+        <p>Copyright: © {packageJson.copyright}</p>
+        <p>License: {packageJson.licenses[0].type} License (<a target="_blank" rel="noreferrer" href="https://github.com/NobuoJt/lifeGame_0/blob/main/LICENSE">LICENSE</a>)</p>
+        <p>Repository: <a target="_blank" rel="noreferrer" href={packageJson.repository.url}>{packageJson.repository.url}</a></p>
+        <details id="oss_licenses">
+          <summary>使用 OSS ライセンス（{OSS_LICENSES.length} パッケージ）</summary>
+          <table className="oss-table">
+            <thead><tr><th>Package</th><th>Version</th><th>License</th></tr></thead>
+            <tbody>
+              {OSS_LICENSES.map((item)=>(
+                <tr key={`${item.name}@${item.version}`}>
+                  <td>{item.name}</td>
+                  <td>{item.version}</td>
+                  <td>{item.license}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="option-hint">
+            生成元: <a target="_blank" rel="noreferrer" href="https://github.com/NobuoJt/lifeGame_0/blob/main/src/generated/licenses.json">src/generated/licenses.json</a>
+          </p>
+        </details>
+      </section>
+
+      <section className="option-section" id="color_set">
         <h2>Color Setting</h2>
-        <p>Live Color</p>
-        <input type="color" value={live_color} onChange={changeLiveColor}   id="live_color"></input>
-        <p>Dead Color</p>
-        <input type="color" value={dead_color} onChange={changeDeadColor}  id="dead_color"></input>
-      </div>
+        <div className="color-controls">
+          <label>Live Color
+            <input type="color" value={live_color} onChange={changeLiveColor} id="live_color"></input>
+          </label>
+          <label>Dead Color
+            <input type="color" value={dead_color} onChange={changeDeadColor} id="dead_color"></input>
+          </label>
+        </div>
+      </section>
     </div>
   }
 

@@ -1,109 +1,105 @@
 #root {
   width: 100%;
-  height :100%;
-}
-
-html, body {
-  
-  
   height: 100%;
-  width: 100%;
-  background-color: black;
-  color: snow;
 }
 
-*{
-  box-sizing:border-box;
+* {
+  box-sizing: border-box;
 }
 
-div{
-  height:100%;
+div {
+  height: 100%;
 }
 
-#playArea{
+#playArea {
   overflow: auto;
   height: calc(100% - 120px);
-  width:100%;
-  
-  table {
   width: 100%;
-  height: 100%;
-  border-collapse: collapse;
-  }
-  
-  tr > td {
-    border: 0px solid #000000;
+  background-color: var(--bg);
+  color: var(--text);
 
-    button#mainSwitch{
+  table {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+  }
+
+  tr > td {
+    border: 0 solid #000000;
+
+    button#mainSwitch {
       width: 100%;
-      height:100%;
-      min-height:30px;
-      min-width:30px;
+      height: 100%;
+      min-height: 30px;
+      min-width: 30px;
       background-color: blue;
-      border-radius: 0px;
-    
-      :hover{
-        width:100%;
-        height:100%;
+      border: 0;
+      border-radius: 0;
+
+      :hover {
+        width: 100%;
+        height: 100%;
       }
     }
-
   }
 }
 
-
-
-#menu{
+#menu {
   overflow: auto;
   position: sticky;
-  top: 0px;
-  height:10%;
+  top: 0;
+  height: 10%;
   max-width: 1700px;
   min-height: 120px;
   display: grid;
   grid-auto-flow: column;
   align-items: center;
   margin: auto;
-  color:white;
+  color: var(--menu-text);
+  background-color: var(--bg);
 
-
-  p{
+  p {
     display: grid;
     grid-auto-flow: column;
     place-items: center;
     align-items: center;
     align-content: center;
     text-align: center;
-    margin:3px;
+    margin: 3px;
     grid-auto-flow: row;
-    inline-size:95%;
-    width:100%;
+    inline-size: 95%;
+    width: 100%;
   }
-  
-  div{
+
+  div {
     display: grid;
     grid-auto-flow: column;
     place-items: center;
     margin: 10px;
-    background-color: darkred;
+    background-color: var(--menu-bg);
+    color: var(--menu-text);
     height: 75%;
     width: auto;
   }
 
-  button,input{
-    margin:5px;
+  button,
+  input,
+  select {
+    margin: 5px;
   }
 
-  #button_show{
-    background: purple;
-    color: white;
+  #button_show {
+    background: var(--menu-mode-bg);
+    color: var(--menu-mode-text);
   }
 
-  #table_cnt_out{
-    background: darkgoldenrod;
+  #table_cnt_out {
+    background: var(--menu-table-bg);
+    color: var(--menu-table-text);
     text-align: center;
     height: 100%-20px;
-    button{
+
+    button {
       width: auto;
       font-size: small;
       margin: 0;
@@ -111,142 +107,229 @@ div{
     }
   }
 
-  #table_cnt_in{
-    background: rgb(216, 158, 11);
-    color: white;
+  #table_cnt_in {
+    background: var(--menu-table-inner-bg);
+    color: var(--menu-table-inner-text);
     height: 100%-20px;
-    input{
+
+    input {
       margin-right: 5px;
     }
   }
 
-  #random{
+  #random {
     height: auto;
     width: auto;
-    
     display: grid;
     grid-auto-flow: column;
     align-items: center;
-    background: darkgreen;
+    background: var(--menu-random-bg);
+    color: var(--menu-random-text);
 
-    button{
-      background: lightgreen;
-      color: black;
+    button {
+      background: var(--random-button-bg);
+      color: var(--random-button-text);
     }
   }
 
-  #reset{
-    background: green;
+  #reset {
+    background: var(--menu-reset-bg);
+    color: var(--menu-reset-text);
   }
 
-  input{
+  input {
     width: 3rem;
-    
     display: grid;
     grid-auto-flow: column;
     place-items: center;
   }
 
-  input#step_time{
+  input#step_time {
     width: 4rem;
-    
     display: grid;
     grid-auto-flow: column;
     place-items: center;
   }
 
-  input#hasAuto,input#hasLoop{
-    width:20px;
+  input#hasAuto,
+  input#hasLoop {
+    width: 20px;
     height: 20px;
-    
   }
 
-  button{
+  button {
     display: grid;
     grid-auto-flow: column;
     place-items: center;
     align-items: center;
-    
-  }
-  button#next{
-    background: lightcoral;
-    color:black;
-  }
-  button#reset{
-    background: black;
-    color: aqua;
-    
   }
 
-  #auto_step{
+  button#next {
+    background: var(--next-bg);
+    color: var(--next-text);
+  }
+
+  button#reset {
+    background: var(--kill-bg);
+    color: var(--kill-text);
+  }
+
+  #auto_step {
     display: grid;
   }
 
-  #stat{
-    background: darkblue;
+  #stat {
+    background: var(--menu-stat-bg);
+    color: var(--menu-stat-text);
     width: 90%;
-    p{
-      overflow:break-word;
+
+    p {
+      overflow: break-word;
       word-break: keep-all;
     }
-
   }
 
-  input#show_as_button{
-    width:20px;
+  input#show_as_button {
+    width: 20px;
     height: 20px;
   }
-
 }
 
-div#export_import_area{
-  textarea#export{
+div#export_import_area {
+  color: var(--text);
+
+  textarea#export {
     width: 100%;
     height: 90%;
-    background-color: midnightblue;
-    color: aliceblue;
+    background-color: var(--textarea-bg);
+    color: var(--textarea-text);
+    border: 1px solid var(--textarea-border);
   }
 
-  button{
-    border: white 1px solid;
+  button {
+    border: 1px solid var(--control-border);
     margin: 2px;
   }
 
-  button#export,button#import{
-    background: lightblue;
-    color: black;
+  button#export,
+  button#import {
+    background: var(--export-bg);
+    color: var(--export-text);
   }
 
-  button#export_at_reset{
-    background: lightgray;
-    color: black;
+  button#export_at_reset {
+    background: var(--export-reset-bg);
+    color: var(--export-reset-text);
   }
 
-  button#export_table_csv,button#import_table_csv{
-    background: lightsalmon;
-    color: black;
+  button#export_table_csv,
+  button#import_table_csv {
+    background: var(--csv-bg);
+    color: var(--csv-text);
   }
 
-  button#show_stat_log{
-    background: lightgreen;
-    color: black;
+  button#show_stat_log {
+    background: var(--statlog-bg);
+    color: var(--statlog-text);
   }
-
 }
-div#option_area{
-  background-color: darkred;
-  color: white;
-  padding: 10px;
-  div{
-    margin: 10px;
-    padding: 10px;
-    position: relative;
-    display: grid;
-    grid-auto-flow: column;
-    align-items: center;
-;
-    background-color: darkred ;
-    height: 75px;
-    width: 500px;
+
+div#option_area {
+  background-color: var(--option-bg);
+  color: var(--option-text);
+  padding: 16px 20px 40px;
+  height: 100%;
+  overflow: auto;
+
+  h1 {
+    margin: 8px 0 20px;
   }
+
+  h2 {
+    margin: 0 0 8px;
+    font-size: 1.25em;
+  }
+
+  p {
+    margin: 6px 0;
+  }
+}
+
+.option-section {
+  background-color: var(--option-card-bg);
+  color: var(--option-card-text);
+  border: 1px solid var(--border);
+  border-radius: var(--control-radius);
+  padding: 16px;
+  margin: 0 0 16px;
+  max-width: 900px;
+  height: auto;
+}
+
+.option-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 10px 0;
+}
+
+.option-field select {
+  padding: 6px 8px;
+  width: min(100%, 320px);
+}
+
+.option-hint {
+  opacity: 0.8;
+  font-size: 0.9em;
+}
+
+.color-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  height: auto;
+}
+
+.color-controls label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.color-controls input[type="color"] {
+  width: 52px;
+  height: 38px;
+  padding: 2px;
+}
+
+#oss_licenses {
+  margin-top: 14px;
+}
+
+#oss_licenses summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.oss-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 0.9em;
+}
+
+.oss-table th,
+.oss-table td {
+  text-align: left;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.oss-table tbody tr:nth-child(even) {
+  background-color: var(--table-stripe);
+}
+
+.oss-table td:last-child {
+  white-space: nowrap;
 }

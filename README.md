@@ -23,7 +23,23 @@
 
 [ライセンス(自)](LICENSE)
 [ライセンス(他)](licenses/)
+[OSS ライセンス一覧](src/generated/licenses.json)
 [開発メモ](startup_memo.md)
+
+## UI テーマ・ヘルプ・ライセンス
+
+- Option 画面で UI テーマを **Dark（オリジナル）/ マテリアルデザイン / デジタル庁 / smartHR** から選べます。
+  カラーモードは **システム設定 / ライト / ダーク** を選べ、設定は `localStorage` に保存されます。
+- 既定は現行と同じ Dark × ダークです。テーマは `<html>` の `data-theme` と `data-color-mode` で切り替え、
+  `color-scheme` と `<meta name="theme-color">` も更新します。色定義は `src/index.css` の CSS 変数に集約しています。
+- 盤面の生死カラーはテーマとは別で、Option の Color Setting から変更できます。
+- Option の **Help / Info** に使い方、本体バージョン、`Service Worker: なし`、著作権（© 2026 NobuoJt）、
+  本体ライセンス、使用 OSS の一覧（折りたたみ）を表示します。
+- OSS 一覧は手書きせず、依存変更時に次で再生成してコミットします。
+
+```sh
+pnpm run licenses   # pnpm licenses list --prod --json > src/generated/licenses.json
+```
 
 ## 既知のバグ
 
@@ -71,8 +87,8 @@
   - 🔴Table CSV 盤面の生死のみ。
   - 🟢Stat Log 全ステップの概略情報
 - Option
-  - バージョン情報。
-  - ライセンス、著作権情報。
+  - UI テーマ（Dark / マテリアルデザイン / デジタル庁 / smartHR）とカラーモードの切替。
+  - ヘルプ（使い方）、本体バージョン、Service Worker（なし）、著作権、ライセンス、OSS 一覧。
   - 生死カラー設定  
 - Graph
   - 生存数、生死数のグラフ。

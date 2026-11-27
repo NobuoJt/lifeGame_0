@@ -1,0 +1,1252 @@
+{
+  "MIT": [
+    {
+      "name": "@esbuild/linux-x64",
+      "versions": [
+        "0.25.12"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@esbuild+linux-x64@0.25.12/node_modules/@esbuild/linux-x64"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/evanw/esbuild#readme",
+      "description": "The Linux 64-bit binary for esbuild, a JavaScript bundler."
+    },
+    {
+      "name": "@jridgewell/resolve-uri",
+      "versions": [
+        "3.1.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@jridgewell+resolve-uri@3.1.2/node_modules/@jridgewell/resolve-uri"
+      ],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/resolve-uri#readme",
+      "description": "Resolve a URI relative to an optional base URI"
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "versions": [
+        "1.6.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@jridgewell+sourcemap-codec@1.6.0/node_modules/@jridgewell/sourcemap-codec"
+      ],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec",
+      "description": "Encode/decode sourcemap mappings"
+    },
+    {
+      "name": "@jridgewell/trace-mapping",
+      "versions": [
+        "0.3.31"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@jridgewell+trace-mapping@0.3.31/node_modules/@jridgewell/trace-mapping"
+      ],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping",
+      "description": "Trace the original position through a source map"
+    },
+    {
+      "name": "@napi-rs/lzma-linux-x64-gnu",
+      "versions": [
+        "1.5.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@napi-rs+lzma-linux-x64-gnu@1.5.1/node_modules/@napi-rs/lzma-linux-x64-gnu"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/Brooooooklyn/lzma#readme",
+      "description": "lzma / lzma2 / xz compression for Node.js and the browser, backed by pure-Rust lzma-rust2 via https://napi.rs"
+    },
+    {
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "versions": [
+        "4.64.10"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@rollup+rollup-linux-x64-gnu@4.64.10/node_modules/@rollup/rollup-linux-x64-gnu"
+      ],
+      "license": "MIT",
+      "author": "Lukas Taegert-Atkinson",
+      "homepage": "https://rollupjs.org/",
+      "description": "Native bindings for Rollup"
+    },
+    {
+      "name": "@types/chai",
+      "versions": [
+        "5.2.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@types+chai@5.2.3/node_modules/@types/chai"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/chai",
+      "description": "TypeScript definitions for chai"
+    },
+    {
+      "name": "@types/deep-eql",
+      "versions": [
+        "4.0.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@types+deep-eql@4.0.2/node_modules/@types/deep-eql"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/deep-eql",
+      "description": "TypeScript definitions for deep-eql"
+    },
+    {
+      "name": "@types/estree",
+      "versions": [
+        "1.0.9"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@types+estree@1.0.9/node_modules/@types/estree"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree",
+      "description": "TypeScript definitions for estree"
+    },
+    {
+      "name": "@vitest/spy",
+      "versions": [
+        "5.0.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@vitest+spy@5.0.5/node_modules/@vitest/spy"
+      ],
+      "license": "MIT",
+      "homepage": "https://vitest.dev/api/mock",
+      "description": "Lightweight Jest compatible spy implementation"
+    },
+    {
+      "name": "ansi-styles",
+      "versions": [
+        "3.2.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/ansi-styles@3.2.1/node_modules/ansi-styles"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/chalk/ansi-styles#readme",
+      "description": "ANSI escape codes for styling strings in the terminal"
+    },
+    {
+      "name": "array-find-index",
+      "versions": [
+        "1.0.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/array-find-index@1.0.2/node_modules/array-find-index"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/array-find-index#readme",
+      "description": "ES2015 `Array#findIndex()` ponyfill"
+    },
+    {
+      "name": "asap",
+      "versions": [
+        "2.0.6"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/asap@2.0.6/node_modules/asap"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/kriskowal/asap#readme",
+      "description": "High-priority task queue for Node.js and browsers"
+    },
+    {
+      "name": "assertion-error",
+      "versions": [
+        "2.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/assertion-error@2.0.1/node_modules/assertion-error"
+      ],
+      "license": "MIT",
+      "author": "Jake Luer",
+      "homepage": "https://github.com/chaijs/assertion-error#readme",
+      "description": "Error constructor for test and validation frameworks that implements standardized AssertionError specification."
+    },
+    {
+      "name": "balanced-match",
+      "versions": [
+        "1.0.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/balanced-match@1.0.2/node_modules/balanced-match"
+      ],
+      "license": "MIT",
+      "author": "Julian Gruber",
+      "homepage": "https://github.com/juliangruber/balanced-match",
+      "description": "Match balanced character pairs, like \"{\" and \"}\""
+    },
+    {
+      "name": "brace-expansion",
+      "versions": [
+        "1.1.21"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/brace-expansion@1.1.21/node_modules/brace-expansion"
+      ],
+      "license": "MIT",
+      "author": "Julian Gruber",
+      "homepage": "https://github.com/juliangruber/brace-expansion",
+      "description": "Brace expansion as known from sh/bash"
+    },
+    {
+      "name": "chai",
+      "versions": [
+        "6.3.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/chai@6.3.0/node_modules/chai"
+      ],
+      "license": "MIT",
+      "author": "Jake Luer",
+      "homepage": "http://chaijs.com",
+      "description": "BDD/TDD assertion library for node.js and the browser. Test framework agnostic."
+    },
+    {
+      "name": "chalk",
+      "versions": [
+        "2.4.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/chalk@2.4.2/node_modules/chalk"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/chalk/chalk#readme",
+      "description": "Terminal string styling done right"
+    },
+    {
+      "name": "color-convert",
+      "versions": [
+        "1.9.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/color-convert@1.9.3/node_modules/color-convert"
+      ],
+      "license": "MIT",
+      "author": "Heather Arthur",
+      "homepage": "https://github.com/Qix-/color-convert#readme",
+      "description": "Plain color conversion functions"
+    },
+    {
+      "name": "color-name",
+      "versions": [
+        "1.1.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/color-name@1.1.3/node_modules/color-name"
+      ],
+      "license": "MIT",
+      "author": "DY",
+      "homepage": "https://github.com/dfcreative/color-name",
+      "description": "A list of color names and its values"
+    },
+    {
+      "name": "concat-map",
+      "versions": [
+        "0.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/concat-map@0.0.1/node_modules/concat-map"
+      ],
+      "license": "MIT",
+      "author": "James Halliday",
+      "homepage": "https://github.com/substack/node-concat-map#readme",
+      "description": "concatenative mapdashery"
+    },
+    {
+      "name": "csv-writer",
+      "versions": [
+        "1.6.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/csv-writer@1.6.0/node_modules/csv-writer"
+      ],
+      "license": "MIT",
+      "author": "Ryuichi Inagaki",
+      "homepage": "https://github.com/ryu1kn/csv-writer#readme",
+      "description": "Convert objects/arrays into a CSV string or write them into a CSV file"
+    },
+    {
+      "name": "debug",
+      "versions": [
+        "3.2.7"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/debug@3.2.7_supports-color@5.5.0/node_modules/debug"
+      ],
+      "license": "MIT",
+      "author": "TJ Holowaychuk",
+      "homepage": "https://github.com/visionmedia/debug#readme",
+      "description": "small debugging utility"
+    },
+    {
+      "name": "debuglog",
+      "versions": [
+        "1.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/debuglog@1.0.1/node_modules/debuglog"
+      ],
+      "license": "MIT",
+      "author": "Sam Roberts",
+      "homepage": "https://github.com/sam-github/node-debuglog#readme",
+      "description": "backport of util.debuglog from node v0.11"
+    },
+    {
+      "name": "es-errors",
+      "versions": [
+        "1.3.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/es-errors@1.3.0/node_modules/es-errors"
+      ],
+      "license": "MIT",
+      "author": "Jordan Harband",
+      "homepage": "https://github.com/ljharb/es-errors#readme",
+      "description": "A simple cache for a few of the JS Error constructors."
+    },
+    {
+      "name": "es-module-lexer",
+      "versions": [
+        "2.3.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/es-module-lexer@2.3.2/node_modules/es-module-lexer"
+      ],
+      "license": "MIT",
+      "author": "Guy Bedford",
+      "homepage": "https://github.com/guybedford/es-module-lexer#readme",
+      "description": "Lexes ES modules returning their import/export metadata"
+    },
+    {
+      "name": "esbuild",
+      "versions": [
+        "0.25.12"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/esbuild@0.25.12/node_modules/esbuild"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/evanw/esbuild#readme",
+      "description": "An extremely fast JavaScript and CSS bundler and minifier."
+    },
+    {
+      "name": "escape-string-regexp",
+      "versions": [
+        "1.0.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/escape-string-regexp@1.0.5/node_modules/escape-string-regexp"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/escape-string-regexp#readme",
+      "description": "Escape RegExp special characters"
+    },
+    {
+      "name": "estree-walker",
+      "versions": [
+        "3.0.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/estree-walker@3.0.3/node_modules/estree-walker"
+      ],
+      "license": "MIT",
+      "author": "Rich Harris",
+      "homepage": "https://github.com/Rich-Harris/estree-walker#readme",
+      "description": "Traverse an ESTree-compliant AST"
+    },
+    {
+      "name": "fdir",
+      "versions": [
+        "6.5.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/fdir@6.5.0_picomatch@4.0.7/node_modules/fdir"
+      ],
+      "license": "MIT",
+      "author": "thecodrr",
+      "homepage": "https://github.com/thecodrr/fdir#readme",
+      "description": "The fastest directory crawler & globbing alternative to glob, fast-glob, & tiny-glob. Crawls 1m files in < 1s"
+    },
+    {
+      "name": "function-bind",
+      "versions": [
+        "1.1.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/function-bind@1.1.2/node_modules/function-bind"
+      ],
+      "license": "MIT",
+      "author": "Raynos",
+      "homepage": "https://github.com/Raynos/function-bind",
+      "description": "Implementation of Function.prototype.bind"
+    },
+    {
+      "name": "has-flag",
+      "versions": [
+        "3.0.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/has-flag@3.0.0/node_modules/has-flag"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/has-flag#readme",
+      "description": "Check if argv has a specific flag"
+    },
+    {
+      "name": "hasown",
+      "versions": [
+        "2.0.4"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/hasown@2.0.4/node_modules/hasown"
+      ],
+      "license": "MIT",
+      "author": "Jordan Harband",
+      "homepage": "https://github.com/inspect-js/hasOwn#readme",
+      "description": "A robust, ES3 compatible, \"has own property\" predicate."
+    },
+    {
+      "name": "is-core-module",
+      "versions": [
+        "2.17.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/is-core-module@2.17.0/node_modules/is-core-module"
+      ],
+      "license": "MIT",
+      "author": "Jordan Harband",
+      "homepage": "https://github.com/inspect-js/is-core-module",
+      "description": "Is this specifier a node.js core module?"
+    },
+    {
+      "name": "json-parse-even-better-errors",
+      "versions": [
+        "2.3.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/json-parse-even-better-errors@2.3.1/node_modules/json-parse-even-better-errors"
+      ],
+      "license": "MIT",
+      "author": "Kat Marchán",
+      "homepage": "https://github.com/npm/json-parse-even-better-errors#readme",
+      "description": "JSON.parse with context information on error"
+    },
+    {
+      "name": "magic-string",
+      "versions": [
+        "1.4.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/magic-string@1.4.3/node_modules/magic-string"
+      ],
+      "license": "MIT",
+      "author": "Rich Harris",
+      "homepage": "https://github.com/Rich-Harris/magic-string#readme",
+      "description": "Modify strings, generate sourcemaps"
+    },
+    {
+      "name": "minimist",
+      "versions": [
+        "1.2.8"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/minimist@1.2.8/node_modules/minimist"
+      ],
+      "license": "MIT",
+      "author": "James Halliday",
+      "homepage": "https://github.com/minimistjs/minimist",
+      "description": "parse argument options"
+    },
+    {
+      "name": "mkdirp",
+      "versions": [
+        "0.5.6"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/mkdirp@0.5.6/node_modules/mkdirp"
+      ],
+      "license": "MIT",
+      "author": "James Halliday",
+      "homepage": "https://github.com/substack/node-mkdirp#readme",
+      "description": "Recursively mkdir, like `mkdir -p`"
+    },
+    {
+      "name": "ms",
+      "versions": [
+        "2.1.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/ms@2.1.3/node_modules/ms"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel/ms#readme",
+      "description": "Tiny millisecond conversion utility"
+    },
+    {
+      "name": "nanoid",
+      "versions": [
+        "3.3.20"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/nanoid@3.3.20/node_modules/nanoid"
+      ],
+      "license": "MIT",
+      "author": "Andrey Sitnik",
+      "homepage": "https://github.com/ai/nanoid#readme",
+      "description": "A tiny (116 bytes), secure URL-friendly unique string ID generator"
+    },
+    {
+      "name": "obug",
+      "versions": [
+        "3.0.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/obug@3.0.0/node_modules/obug"
+      ],
+      "license": "MIT",
+      "author": "Kevin Deng",
+      "homepage": "https://github.com/sxzz/obug#readme",
+      "description": "A lightweight JavaScript debugging utility, forked from debug, featuring TypeScript and ESM support."
+    },
+    {
+      "name": "os-homedir",
+      "versions": [
+        "1.0.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/os-homedir@1.0.2/node_modules/os-homedir"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/os-homedir#readme",
+      "description": "Node.js 4 `os.homedir()` ponyfill"
+    },
+    {
+      "name": "os-tmpdir",
+      "versions": [
+        "1.0.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/os-tmpdir@1.0.2/node_modules/os-tmpdir"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/os-tmpdir#readme",
+      "description": "Node.js os.tmpdir() ponyfill"
+    },
+    {
+      "name": "path-is-absolute",
+      "versions": [
+        "1.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/path-is-absolute@1.0.1/node_modules/path-is-absolute"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/path-is-absolute#readme",
+      "description": "Node.js 0.12 path.isAbsolute() ponyfill"
+    },
+    {
+      "name": "path-parse",
+      "versions": [
+        "1.0.7"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/path-parse@1.0.7/node_modules/path-parse"
+      ],
+      "license": "MIT",
+      "author": "Javier Blanco",
+      "homepage": "https://github.com/jbgutierrez/path-parse#readme",
+      "description": "Node.js path.parse() ponyfill"
+    },
+    {
+      "name": "picomatch",
+      "versions": [
+        "4.0.7"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/picomatch@4.0.7/node_modules/picomatch"
+      ],
+      "license": "MIT",
+      "author": "Jon Schlinkert",
+      "homepage": "https://github.com/micromatch/picomatch",
+      "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions."
+    },
+    {
+      "name": "plotly.js-dist",
+      "versions": [
+        "3.7.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/plotly.js-dist@3.7.0/node_modules/plotly.js-dist"
+      ],
+      "license": "MIT",
+      "author": "Plotly, Inc.",
+      "homepage": "https://github.com/plotly/plotly.js#readme",
+      "description": "Ready-to-use plotly.js distributed bundle."
+    },
+    {
+      "name": "postcss",
+      "versions": [
+        "8.5.31"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/postcss@8.5.31/node_modules/postcss"
+      ],
+      "license": "MIT",
+      "author": "Andrey Sitnik",
+      "homepage": "https://postcss.org/",
+      "description": "Tool for transforming styles with JS plugins"
+    },
+    {
+      "name": "react",
+      "versions": [
+        "19.3.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/react@19.3.1/node_modules/react"
+      ],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "React is a JavaScript library for building user interfaces."
+    },
+    {
+      "name": "react-dom",
+      "versions": [
+        "19.3.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/react-dom@19.3.1_react@19.3.1/node_modules/react-dom"
+      ],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "React package for working with the DOM."
+    },
+    {
+      "name": "resolve",
+      "versions": [
+        "1.22.13"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/resolve@1.22.13/node_modules/resolve"
+      ],
+      "license": "MIT",
+      "author": "James Halliday",
+      "homepage": "https://github.com/browserify/resolve#readme",
+      "description": "resolve like require.resolve() on behalf of files asynchronously and synchronously"
+    },
+    {
+      "name": "rollup",
+      "versions": [
+        "4.64.10"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/rollup@4.64.10/node_modules/rollup"
+      ],
+      "license": "MIT",
+      "author": "Rich Harris",
+      "homepage": "https://rollupjs.org/",
+      "description": "Next-generation ES module bundler"
+    },
+    {
+      "name": "scheduler",
+      "versions": [
+        "0.28.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/scheduler@0.28.0/node_modules/scheduler"
+      ],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "Cooperative scheduler for the browser environment."
+    },
+    {
+      "name": "spdx-compare",
+      "versions": [
+        "1.0.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-compare@1.0.0/node_modules/spdx-compare"
+      ],
+      "license": "MIT",
+      "author": "Kyle E. Mitchell",
+      "homepage": "https://github.com/kemitchell/spdx-compare.js#readme",
+      "description": "compare SPDX license expressions"
+    },
+    {
+      "name": "spdx-expression-parse",
+      "versions": [
+        "3.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-expression-parse@3.0.1/node_modules/spdx-expression-parse"
+      ],
+      "license": "MIT",
+      "author": "Kyle E. Mitchell",
+      "homepage": "https://github.com/jslicense/spdx-expression-parse.js#readme",
+      "description": "parse SPDX license expressions"
+    },
+    {
+      "name": "spdx-satisfies",
+      "versions": [
+        "4.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-satisfies@4.0.1/node_modules/spdx-satisfies"
+      ],
+      "license": "MIT",
+      "author": "Kyle E. Mitchell",
+      "homepage": "https://github.com/kemitchell/spdx-satisfies.js#readme",
+      "description": "test whether SPDX expressions satisfy licensing criteria"
+    },
+    {
+      "name": "std-env",
+      "versions": [
+        "4.3.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/std-env@4.3.0/node_modules/std-env"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/unjs/std-env#readme",
+      "description": "Runtime agnostic JS utils"
+    },
+    {
+      "name": "supports-color",
+      "versions": [
+        "5.5.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/supports-color@5.5.0/node_modules/supports-color"
+      ],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/chalk/supports-color#readme",
+      "description": "Detect whether a terminal supports color"
+    },
+    {
+      "name": "supports-preserve-symlinks-flag",
+      "versions": [
+        "1.0.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/supports-preserve-symlinks-flag@1.0.0/node_modules/supports-preserve-symlinks-flag"
+      ],
+      "license": "MIT",
+      "author": "Jordan Harband",
+      "homepage": "https://github.com/inspect-js/node-supports-preserve-symlinks-flag#readme",
+      "description": "Determine if the current node version supports the `--preserve-symlinks` flag."
+    },
+    {
+      "name": "tinybench",
+      "versions": [
+        "6.2.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/tinybench@6.2.2/node_modules/tinybench"
+      ],
+      "license": "MIT",
+      "homepage": "https://github.com/tinylibs/tinybench#readme",
+      "description": "🔎 A simple, tiny and lightweight benchmarking library!"
+    },
+    {
+      "name": "tinyexec",
+      "versions": [
+        "1.3.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/tinyexec@1.3.1/node_modules/tinyexec"
+      ],
+      "license": "MIT",
+      "author": "James Garbutt",
+      "homepage": "https://github.com/tinylibs/tinyexec#readme",
+      "description": "A minimal library for executing processes in Node"
+    },
+    {
+      "name": "tinyglobby",
+      "versions": [
+        "0.2.17"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/tinyglobby@0.2.17/node_modules/tinyglobby"
+      ],
+      "license": "MIT",
+      "author": "Superchupu",
+      "homepage": "https://superchupu.dev/tinyglobby",
+      "description": "A fast and minimal alternative to globby and fast-glob"
+    },
+    {
+      "name": "treeify",
+      "versions": [
+        "1.1.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/treeify@1.1.0/node_modules/treeify"
+      ],
+      "license": "MIT",
+      "author": "Luke Plaster",
+      "homepage": "https://github.com/notatestuser/treeify#readme",
+      "description": "converts a JS object into a nice and readable tree structure for the console"
+    },
+    {
+      "name": "util-extend",
+      "versions": [
+        "1.0.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/util-extend@1.0.3/node_modules/util-extend"
+      ],
+      "license": "MIT",
+      "author": "",
+      "homepage": "https://github.com/isaacs/util-extend#readme",
+      "description": "Node's internal object extension function"
+    },
+    {
+      "name": "why-is-node-running",
+      "versions": [
+        "3.2.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/why-is-node-running@3.2.1/node_modules/why-is-node-running"
+      ],
+      "license": "MIT",
+      "author": "Mathias Buus",
+      "homepage": "https://github.com/mafintosh/why-is-node-running",
+      "description": "Node is running but you don't know why? why-is-node-running is here to help you."
+    }
+  ],
+  "Unknown": [
+    {
+      "name": "@vitest/mocker",
+      "versions": [
+        "5.0.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/@vitest+mocker@5.0.5_vite@6.4.5_@types+node@26.6.6_/node_modules/@vitest/mocker"
+      ],
+      "license": "Unknown"
+    },
+    {
+      "name": "vite",
+      "versions": [
+        "6.4.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/vite@6.4.5_@types+node@26.6.6/node_modules/vite"
+      ],
+      "license": "Unknown"
+    },
+    {
+      "name": "vitest",
+      "versions": [
+        "5.0.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/vitest@5.0.5_@types+node@26.6.6_vite@6.4.5_@types+node@26.6.6_/node_modules/vitest"
+      ],
+      "license": "Unknown"
+    }
+  ],
+  "ISC": [
+    {
+      "name": "abbrev",
+      "versions": [
+        "1.1.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/abbrev@1.1.1/node_modules/abbrev"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/abbrev-js#readme",
+      "description": "Like ruby's abbrev module, but in js"
+    },
+    {
+      "name": "dezalgo",
+      "versions": [
+        "1.0.4"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/dezalgo@1.0.4/node_modules/dezalgo"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/dezalgo",
+      "description": "Contain async insanity so that the dark pony lord doesn't eat souls"
+    },
+    {
+      "name": "fs.realpath",
+      "versions": [
+        "1.0.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/fs.realpath@1.0.0/node_modules/fs.realpath"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/fs.realpath#readme",
+      "description": "Use node's fs.realpath, but fall back to the JS implementation if the native one fails"
+    },
+    {
+      "name": "glob",
+      "versions": [
+        "7.2.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/glob@7.2.3/node_modules/glob"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/node-glob#readme",
+      "description": "a little globber"
+    },
+    {
+      "name": "graceful-fs",
+      "versions": [
+        "4.2.11"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/graceful-fs@4.2.11/node_modules/graceful-fs"
+      ],
+      "license": "ISC",
+      "homepage": "https://github.com/isaacs/node-graceful-fs#readme",
+      "description": "A drop-in replacement for fs, making various improvements."
+    },
+    {
+      "name": "hosted-git-info",
+      "versions": [
+        "2.8.9"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/hosted-git-info@2.8.9/node_modules/hosted-git-info"
+      ],
+      "license": "ISC",
+      "author": "Rebecca Turner",
+      "homepage": "https://github.com/npm/hosted-git-info",
+      "description": "Provides metadata and conversions from repository urls for Github, Bitbucket and Gitlab"
+    },
+    {
+      "name": "inflight",
+      "versions": [
+        "1.0.6"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/inflight@1.0.6/node_modules/inflight"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/inflight",
+      "description": "Add callbacks to requests in flight to avoid async duplication"
+    },
+    {
+      "name": "inherits",
+      "versions": [
+        "2.0.4"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/inherits@2.0.4/node_modules/inherits"
+      ],
+      "license": "ISC",
+      "homepage": "https://github.com/isaacs/inherits#readme",
+      "description": "Browser-friendly inheritance fully compatible with standard node.js inherits()"
+    },
+    {
+      "name": "minimatch",
+      "versions": [
+        "3.1.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/minimatch@3.1.5/node_modules/minimatch"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/minimatch#readme",
+      "description": "a glob matcher in javascript"
+    },
+    {
+      "name": "nopt",
+      "versions": [
+        "4.0.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/nopt@4.0.3/node_modules/nopt"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/nopt#readme",
+      "description": "Option parsing for Node, supporting types, shorthands, etc. Used by npm."
+    },
+    {
+      "name": "npm-normalize-package-bin",
+      "versions": [
+        "1.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/npm-normalize-package-bin@1.0.1/node_modules/npm-normalize-package-bin"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/npm-normalize-package-bin#readme",
+      "description": "Turn any flavor of allowable package.json bin into a normalized object"
+    },
+    {
+      "name": "once",
+      "versions": [
+        "1.4.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/once@1.4.0/node_modules/once"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/once#readme",
+      "description": "Run a function exactly one time"
+    },
+    {
+      "name": "osenv",
+      "versions": [
+        "0.1.5"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/osenv@0.1.5/node_modules/osenv"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/osenv#readme",
+      "description": "Look up environment settings specific to different operating systems"
+    },
+    {
+      "name": "picocolors",
+      "versions": [
+        "1.1.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/picocolors@1.1.1/node_modules/picocolors"
+      ],
+      "license": "ISC",
+      "author": "Alexey Raspopov",
+      "homepage": "https://github.com/alexeyraspopov/picocolors#readme",
+      "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors"
+    },
+    {
+      "name": "read-installed",
+      "versions": [
+        "4.0.3"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/read-installed@4.0.3/node_modules/read-installed"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/read-installed#readme",
+      "description": "Read all the installed packages in a folder, and return a tree structure with all the data."
+    },
+    {
+      "name": "read-package-json",
+      "versions": [
+        "2.1.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/read-package-json@2.1.2/node_modules/read-package-json"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/read-package-json#readme",
+      "description": "The thing npm uses to read package.json files with semantics and defaults and validation"
+    },
+    {
+      "name": "readdir-scoped-modules",
+      "versions": [
+        "1.1.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/readdir-scoped-modules@1.1.0/node_modules/readdir-scoped-modules"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/readdir-scoped-modules",
+      "description": "Like `fs.readdir` but handling `@org/module` dirs as if they were a single entry."
+    },
+    {
+      "name": "semver",
+      "versions": [
+        "5.7.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/semver@5.7.2/node_modules/semver"
+      ],
+      "license": "ISC",
+      "author": "GitHub Inc.",
+      "homepage": "https://github.com/npm/node-semver#readme",
+      "description": "The semantic version parser used by npm."
+    },
+    {
+      "name": "slide",
+      "versions": [
+        "1.1.6"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/slide@1.1.6/node_modules/slide"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/slide-flow-control#readme",
+      "description": "A flow control lib small enough to fit on in a slide presentation. Derived live at Oak.JS"
+    },
+    {
+      "name": "wrappy",
+      "versions": [
+        "1.0.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/wrappy@1.0.2/node_modules/wrappy"
+      ],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/npm/wrappy",
+      "description": "Callback wrapping utility"
+    }
+  ],
+  "Apache-2.0": [
+    {
+      "name": "expect-type",
+      "versions": [
+        "1.4.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/expect-type@1.4.0/node_modules/expect-type"
+      ],
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/mmkal/expect-type#readme"
+    },
+    {
+      "name": "spdx-correct",
+      "versions": [
+        "3.2.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-correct@3.2.0/node_modules/spdx-correct"
+      ],
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/jslicense/spdx-correct.js#readme",
+      "description": "correct invalid SPDX expressions"
+    },
+    {
+      "name": "validate-npm-package-license",
+      "versions": [
+        "3.0.4"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/validate-npm-package-license@3.0.4/node_modules/validate-npm-package-license"
+      ],
+      "license": "Apache-2.0",
+      "author": "Kyle E. Mitchell",
+      "homepage": "https://github.com/kemitchell/validate-npm-package-license.js#readme",
+      "description": "Give me a string and I'll tell you if it's a valid npm package license string"
+    }
+  ],
+  "BSD-3-Clause": [
+    {
+      "name": "license-checker",
+      "versions": [
+        "25.0.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/license-checker@25.0.1_supports-color@5.5.0/node_modules/license-checker"
+      ],
+      "license": "BSD-3-Clause",
+      "author": "Dav Glass",
+      "homepage": "https://github.com/davglass/license-checker#readme",
+      "description": "Check license info for a package"
+    },
+    {
+      "name": "source-map-js",
+      "versions": [
+        "1.2.2"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/source-map-js@1.2.2/node_modules/source-map-js"
+      ],
+      "license": "BSD-3-Clause",
+      "author": "Valentin 7rulnik Semirulnik",
+      "homepage": "https://github.com/7rulnik/source-map-js",
+      "description": "Generates and consumes source maps"
+    }
+  ],
+  "BSD-2-Clause": [
+    {
+      "name": "normalize-package-data",
+      "versions": [
+        "2.5.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/normalize-package-data@2.5.0/node_modules/normalize-package-data"
+      ],
+      "license": "BSD-2-Clause",
+      "author": "Meryn Stol",
+      "homepage": "https://github.com/npm/normalize-package-data#readme",
+      "description": "Normalizes data that can be found in package.json files."
+    }
+  ],
+  "CC-BY-3.0": [
+    {
+      "name": "spdx-exceptions",
+      "versions": [
+        "2.5.0"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-exceptions@2.5.0/node_modules/spdx-exceptions"
+      ],
+      "license": "CC-BY-3.0",
+      "author": "The Linux Foundation",
+      "homepage": "https://github.com/kemitchell/spdx-exceptions.json#readme",
+      "description": "list of SPDX standard license exceptions"
+    }
+  ],
+  "CC0-1.0": [
+    {
+      "name": "spdx-license-ids",
+      "versions": [
+        "3.0.24"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-license-ids@3.0.24/node_modules/spdx-license-ids"
+      ],
+      "license": "CC0-1.0",
+      "author": "Shinnosuke Watanabe",
+      "homepage": "https://github.com/jslicense/spdx-license-ids#readme",
+      "description": "A list of SPDX license identifiers"
+    }
+  ],
+  "(MIT AND CC-BY-3.0)": [
+    {
+      "name": "spdx-ranges",
+      "versions": [
+        "2.1.1"
+      ],
+      "paths": [
+        "/home/nobuo/Projects/lifeGame_0/node_modules/.pnpm/spdx-ranges@2.1.1/node_modules/spdx-ranges"
+      ],
+      "license": "(MIT AND CC-BY-3.0)",
+      "author": "The Linux Foundation",
+      "homepage": "https://github.com/kemitchell/spdx-ranges.js#readme",
+      "description": "list of SPDX standard license ranges"
+    }
+  ]
+}
