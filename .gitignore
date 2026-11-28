@@ -28,3 +28,7 @@ dist-ssr
 *.log
 *.secret
 license_modules.json
+# secrets
+.env
+.env.*
+!.env.example
