@@ -21,6 +21,7 @@
 
 ## ドキュメント
 
+[リポジトリ内ドキュメント](docs/README.md)
 [ライセンス(自)](LICENSE)
 [ライセンス(他)](licenses/)
 [OSS ライセンス一覧](src/generated/licenses.json)
