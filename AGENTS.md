@@ -48,3 +48,10 @@ pnpm run licenses   # OSS 一覧を src/generated/licenses.json に生成
 
 - デフォルトブランチは `main`。Conventional Commits（要約は日本語）。
 - 秘密情報・`.env`・ビルド成果物（`dist/`）をコミットしない。
+
+## 肥大化の抑制
+
+- 追加より先に削る。置き換えた記述、使わなくなった script / flag / 依存 / 互換コードは同じコミットで削除する。
+- 日付入りの分析は結論だけ本体へ、詳細は `docs/archive/YYYY/` へ移す。
+- 予算・archive・削除の手順: `~/server-build/docs/PROJECT-RULES.md` §16 と `~/server-build/docs/runbooks/hygiene.md`。
+  検出は `~/server-build/scripts/nobuo-hygiene`、スキルは `repo-hygiene`。
