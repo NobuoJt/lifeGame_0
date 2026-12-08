@@ -37,7 +37,7 @@ pnpm licenses
 
 ## 運用
 
-- サーバー上の unit は無い。公開・TLS・DNS は Cloudflare Pages と server-nobuo の `SERVICE.md` を正とする。
+- サーバー上の unit は無い。公開・TLS・DNS は Cloudflare Pages と `~/server-build/docs/SERVICE.md` を正とする。
 - ロールバックは Cloudflare Pages のデプロイ履歴、または `git revert` で行う。
 - Service Worker は持たない（追加しない）。
 
@@ -50,4 +50,4 @@ pnpm licenses
 
 - `../README.md`
 - `../AGENTS.md`
-- server-nobuo: `SERVICE.md`（公開 URL・Pages）
+- `~/server-build/docs/SERVICE.md`（公開 URL・Pages）
