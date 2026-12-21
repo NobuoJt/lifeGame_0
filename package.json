@@ -1,7 +1,7 @@
 {
   "name": "lifegame_0",
   "private": true,
-  "version": "1.0.11",
+  "version": "1.0.12",
   "type": "module",
   "author": "NobuoJt",
   "copyright": "2026 NobuoJt",
@@ -27,18 +27,16 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "typecheck": "tsc -b --noEmit",
     "preview": "vite preview",
     "licenses": "pnpm licenses list --prod --json > src/generated/licenses.json",
     "license-check": "node ./licenses/__generate-licenses.cjs",
     "test": "node --test test/*.test.cjs"
   },
   "dependencies": {
-    "csv-writer": "^1.6.0",
-    "license-checker": "^25.0.1",
     "plotly.js-dist": "^3.0.1",
     "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "vitest": "^5.0.0"
+    "react-dom": "^19.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.21.0",
@@ -46,10 +44,12 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.0.4",
     "@vitejs/plugin-react-swc": "^3.8.0",
+    "csv-writer": "^1.6.0",
     "eslint": "^10.14.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
+    "license-checker": "^25.0.1",
     "typescript": "~5.7.2",
     "typescript-eslint": "^8.72.0",
     "vite": "^6.4.5"

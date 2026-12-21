@@ -15,7 +15,7 @@
 
 ### CI・デプロイ
 
-- GitHub Actions(初) lint / build
+- GitHub Actions(初) lint / typecheck / test / build
 - Vite ビルド
 - Cloudflare Pages(初) ホスティング
 

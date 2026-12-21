@@ -6,7 +6,7 @@
 
 - ブラウザで動くライフゲーム。React + TypeScript + Vite の静的 SPA。
 - 公開: `https://lifegame.nobuo.pgw.jp/`（Cloudflare Pages `lifegame-0.pages.dev`）。
-- 本体バージョン: `../package.json` の `version`（2026-12-03 時点 `1.0.11`）。
+- 本体バージョン: `../package.json` の `version`（2026-12-21 時点 `1.0.12`）。
 
 ## 開発
 
@@ -14,14 +14,15 @@
 pnpm install
 pnpm dev
 pnpm lint
+pnpm typecheck
 pnpm build
 pnpm test
 pnpm licenses
 ```
 
 - Node 24 / pnpm。`npm` / `yarn` を使わない。
-- `typecheck` は独立スクリプトにせず、`pnpm build`（`tsc -b`）で通す。
-- CI: `.github/workflows/ci.yml` が lint → build → test を実行する。
+- `typecheck` は `tsc -b --noEmit` で通す。
+- CI: `.github/workflows/ci.yml` が lint → typecheck → build → test を実行する。
 - 配信は Cloudflare Pages。CI 自体はデプロイを行わない。
 
 ## 構成
